@@ -1,0 +1,25 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<h2> Employee feedback Portal created using Razor pages in ASP.NET Core Web App </h2>
+
+<form method="post">
+    @*
+    Two way data binding  *@
+    <label> Enter feedback here !!</label>
+    <textarea asp-for="Feedback"> </textarea>
+
+    @* validation  *@
+
+    <span asp-validation-for="Feedback" style="color:red"></span>
+
+    <br />
+    <button type="submit">Submit</button>
+
+</form>@if (Model.Message !=null)
+{
+    <p style="color:green">@Model.Message</p>
+}

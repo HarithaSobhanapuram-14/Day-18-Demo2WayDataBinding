@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Demo2WayDataBinding/Demo2WayDataBinding.csproj" />
+  <Project Path="EmployeeFeedbackPortal/EmployeeFeedbackPortal.csproj" />
+</Solution>
